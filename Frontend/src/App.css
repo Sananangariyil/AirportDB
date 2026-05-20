@@ -1,0 +1,89 @@
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    /* position: fixed; */
+}
+
+.navlogo{
+    width: 200px;
+    height: 60px;
+}
+
+.navRight{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btnadd{
+  background-color: rgb(11, 134, 87);
+  border: none;
+}
+
+.btnadd:hover{
+  background-color: rgb(6, 77, 50);
+}
+
+.navicon{
+  color: rgb(11, 134, 87);
+  font-size: 30px;
+}
+.navicon:hover{
+    font-size: 40px;
+}
+
+.formdiv{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    gap: 10px;
+    
+}
+
+.box input{
+    padding: 8px;
+}
+
+.submitbtn{
+    margin-top: 10px;
+    background-color: rgb(11, 134, 87);
+    border: none;
+}
+.submitbtn:hover{
+    background-color: rgb(6, 77, 50) ;
+}
+label{
+    font-weight: bolder;
+}
+
+
+
+.logdiv{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logimg{
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+.logbtn{
+    width: 120px;
+    background-color: goldenrod;
+    border: none;
+}
+.logbtn:hover{
+    background-color: rgb(167, 126, 25);
+}

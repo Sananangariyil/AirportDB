@@ -1,0 +1,48 @@
+/* .table{
+    padding: 40px;
+}
+
+.tablehead{
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+thead{
+    color: black;
+    text-align: center;
+    font-weight: bold;
+}
+td{
+    text-align: center;
+    vertical-align: middle;
+} */
+
+
+.cardContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.ticketCard{
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border: 1px solid yellow;
+}
+.title{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.cardButtons{
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+}
+.cardButtons Button{
+    width: 80px;
+}
